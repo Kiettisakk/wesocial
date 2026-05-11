@@ -1,0 +1,711 @@
+<!DOCTYPE html
+  PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xmlns:og="http://ogp.me/ns#" xmlns:fb="http://www.facebook.com/2008/fbml">
+
+<head>
+  <title>Application - We Social</title>
+  <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="APPLICATION ตอบสนองทุกไลฟ์สไตล์ พัฒนาช่องทางการรับชมแบบสด ๆ เสิร์ฟตรงถึงมือคุณ ทุกที่ ทุกเวลา" />
+  <meta property="og:title" content="We Social รวมทุก Application ช่อง 7HD และ Bugaboo.TV" />
+  <meta property="og:description"
+    content="ตอบสนองทุกไลฟ์สไตล์ พัฒนาช่องทางการรับชมแบบสด ๆ เสิร์ฟตรงถึงมือคุณ ทุกที่ ทุกเวลา" />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="https://static.ch7.com/images/theme2014/landing/we_social1.jpg" />
+  <meta property="og:url" content="http://www.ch7.com/wesocial/app.html" />
+  <meta property="og:site_name" content="www.ch7.com" />
+  <link rel="canonical" href="http://www.ch7.com/wesocial/app.html" />
+  <link href="https://static.bugaboo.tv/css/bootstrap3.1.css" rel="stylesheet" type="text/css" />
+  <link href="https://static.bugaboo.tv/css/socialpage_style.css" rel="stylesheet" type="text/css" />
+  <script src="https://static.bugaboo.tv/js/horo.html5shiv.min.js"></script>
+  <script src="https://static.bugaboo.tv/js/horo.respond.min.js"></script>
+  <script src="https://static.bugaboo.tv/js/jquery-3.3.1.min.js" type="text/javascript" charset="utf-8"></script>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Noto+Sans+Thai:wght@300;400&display=swap"
+    rel="stylesheet">
+  <style type="text/css">
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      overflow-x: hidden;
+    }
+
+    img.hd-logo {
+      width: 64px;
+      height: auto;
+      padding-top: 6px;
+    }
+
+    img.hd-logo._mobile {
+      width: 48px;
+    }
+
+    .main-nav-area .nav {
+      padding-left: 16px;
+    }
+
+    .share-icon {
+      background: url(https://static.ch7.com/images/theme2018/social-icon.png) no-repeat scroll center center transparent;
+      display: inline-block;
+      height: 40px;
+      width: 40px;
+      transition: all 0.3s ease;
+      margin-left: 10px;
+    }
+
+    .fb {
+      background-position: 0 0;
+    }
+
+    .tw {
+      background-position: -55px 0 !important;
+    }
+
+    .tw:hover {
+      background-position: -55px -40px !important;
+    }
+
+    /* ===== APP PAGE ===== */
+    .app-section,
+    .app-section * {
+      box-sizing: border-box;
+    }
+
+    .app-section {
+      position: relative;
+      width: 100%;
+      height: 633px;
+      overflow: hidden;
+    }
+
+    .app-bg {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      z-index: 0;
+    }
+
+    .app-bg-cover {
+      position: absolute;
+      inset: 0;
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+    }
+
+    .app-inner {
+      position: absolute;
+      top: 0;
+      left: 50%;
+      width: 1440px;
+      height: 633px;
+      z-index: 10;
+      transform: translateX(-50%);
+      transform-origin: top center;
+    }
+
+    .app-logo-box {
+      position: absolute;
+      left: 89px;
+      top: 134px;
+      width: 141px;
+      height: 141px;
+      border-radius: 20px;
+      overflow: hidden;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .app-logo-box img {
+      width: 141px;
+      height: auto;
+      object-fit: contain;
+    }
+
+    .app-text {
+      position: absolute;
+      left: 88px;
+      top: 292px;
+    }
+
+    .app-text .lbl {
+      font-family: 'Inter', sans-serif;
+      font-size: 12px;
+      font-weight: 400;
+      line-height: normal;
+      color: #000;
+      margin-bottom: 4px;
+    }
+
+    .app-text.wh .lbl {
+      color: #fff;
+    }
+
+    .app-text .nm {
+      font-family: 'Inter', sans-serif;
+      font-size: 20px;
+      font-weight: 500;
+      line-height: normal;
+      color: #000;
+      margin-bottom: 4px;
+    }
+
+    .app-text.wh .nm {
+      color: #fff;
+    }
+
+    .app-text .dc {
+      font-family: 'Inter', 'Noto Sans Thai', sans-serif;
+      font-size: 12px;
+      color: #000;
+      max-width: 500px;
+      line-height: 1.5;
+      white-space: normal;
+      word-wrap: break-word;
+      overflow-wrap: break-word;
+    }
+
+    .app-text.wh .dc {
+      color: #fff;
+    }
+
+    #bbtvch7 .app-text .dc {
+      line-height: normal;
+      max-width: none;
+      white-space: nowrap;
+    }
+
+    .app-stores {
+      position: absolute;
+      left: 88px;
+      top: 365px;
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+    }
+
+    .app-stores a {
+      display: block;
+      line-height: 0;
+    }
+
+    .app-stores a img {
+      height: 48px;
+      width: 163px;
+      object-fit: contain;
+      transition: opacity 0.2s;
+    }
+
+    .app-stores a:hover img {
+      opacity: 0.85;
+    }
+
+    .app-devices {
+      position: absolute;
+      left: 723px;
+      top: 36px;
+      width: 635px;
+      height: 568px;
+      overflow: hidden;
+    }
+
+    .mockup-ipad {
+      position: absolute;
+      left: 241px;
+      top: 2px;
+      width: 388px;
+      height: 561px;
+      object-fit: cover;
+    }
+
+    .mockup-phone {
+      position: absolute;
+      left: 7px;
+      top: 151px;
+      width: 205px;
+      height: 412px;
+      object-fit: cover;
+    }
+
+    .ch7-ellipse {
+      position: absolute;
+      mix-blend-mode: multiply;
+      display: block;
+    }
+
+    @media (max-width: 1439px) and (min-width: 993px) {
+      .app-section {
+        height: 633px;
+      }
+
+      .app-inner {
+        transform: translateX(-50%) scale(0.999);
+      }
+    }
+
+    @media (max-width: 1366px) and (min-width: 993px) {
+      .app-section {
+        height: 601px;
+      }
+
+      .app-inner {
+        transform: translateX(-50%) scale(0.949);
+      }
+    }
+
+    @media (max-width: 1280px) and (min-width: 993px) {
+      .app-section {
+        height: 563px;
+      }
+
+      .app-inner {
+        transform: translateX(-50%) scale(0.889);
+      }
+    }
+
+    @media (max-width: 1180px) and (min-width: 993px) {
+      .app-section {
+        height: 519px;
+      }
+
+      .app-inner {
+        transform: translateX(-50%) scale(0.819);
+      }
+    }
+
+    @media (max-width: 1080px) and (min-width: 993px) {
+      .app-section {
+        height: 475px;
+      }
+
+      .app-inner {
+        transform: translateX(-50%) scale(0.75);
+      }
+    }
+
+    @media (max-width: 992px) {
+      .app-section {
+        min-height: 0;
+        height: auto;
+        padding: 0;
+      }
+
+      .app-inner {
+        position: relative;
+        width: 100%;
+        height: auto;
+        min-height: 620px;
+        padding: 48px 40px 56px;
+        transform: none;
+        left: 0;
+        display: grid;
+        grid-template-columns: minmax(230px, 38%) 1fr;
+        grid-template-areas:
+          "logo devices"
+          "text devices"
+          "stores devices";
+        column-gap: 28px;
+        align-content: center;
+      }
+
+      .app-logo-box {
+        position: relative;
+        left: 0;
+        top: 0;
+        grid-area: logo;
+        width: 116px;
+        height: 116px;
+        border-radius: 16px;
+        margin-bottom: 18px;
+      }
+
+      .app-logo-box img {
+        width: 116px;
+      }
+
+      .app-text {
+        position: relative;
+        left: 0;
+        top: 0;
+        grid-area: text;
+        z-index: 2;
+        margin-bottom: 18px;
+      }
+
+      .app-text .dc {
+        max-width: 360px;
+      }
+
+      #bbtvch7 .app-text .dc {
+        max-width: 360px;
+        white-space: normal;
+      }
+
+      .app-stores {
+        position: relative;
+        left: 0;
+        top: 0 !important;
+        grid-area: stores;
+        z-index: 2;
+        flex-wrap: wrap;
+        gap: 10px;
+      }
+
+      .app-stores a img {
+        width: 142px;
+        height: auto;
+      }
+
+      .app-devices {
+        position: absolute;
+        grid-area: devices;
+        left: auto;
+        right: 24px;
+        top: 46px;
+        width: 100%;
+        max-width: 420px;
+        height: 520px;
+        overflow: visible;
+      }
+
+      .mockup-ipad {
+        left: auto;
+        right: 0;
+        top: 0;
+        width: 282px;
+        height: auto;
+      }
+
+      .mockup-phone {
+        left: 30px;
+        top: 138px;
+        width: 150px;
+        height: auto;
+      }
+
+      .ch7-ellipse {
+        transform: scale(0.8);
+        transform-origin: center;
+      }
+    }
+
+    @media (max-width: 860px) {
+      .app-inner {
+        min-height: 760px;
+        padding: 36px 24px 46px;
+        display: block;
+      }
+
+      .app-logo-box {
+        margin-bottom: 16px;
+      }
+
+      .app-text {
+        max-width: 100%;
+        margin-bottom: 18px;
+      }
+
+      .app-text .dc {
+        max-width: 100%;
+        line-height: 1.55;
+      }
+
+      #bbtvch7 .app-text .dc {
+        max-width: 100%;
+        line-height: normal;
+      }
+
+      .app-stores {
+        max-width: 328px;
+        margin-bottom: 26px;
+      }
+
+      .app-devices {
+        position: relative;
+        right: auto;
+        top: auto;
+        max-width: 390px;
+        height: 430px;
+        margin: 8px auto 0;
+      }
+
+      .mockup-ipad {
+        right: 0;
+        width: min(64vw, 250px);
+      }
+
+      .mockup-phone {
+        left: 0;
+        top: 112px;
+        width: min(35vw, 136px);
+      }
+    }
+
+    @media (max-width: 480px) {
+      .app-inner {
+        min-height: 700px;
+        padding: 30px 18px 40px;
+      }
+
+      .app-logo-box {
+        width: 96px;
+        height: 96px;
+        border-radius: 14px;
+      }
+
+      .app-logo-box img {
+        width: 96px;
+      }
+
+      .app-stores {
+        width: 100%;
+        max-width: 338px;
+        gap: 8px;
+      }
+
+      .app-stores a img {
+        width: 150px;
+      }
+
+      .app-devices {
+        height: 356px;
+        max-width: 324px;
+      }
+
+      .mockup-ipad {
+        width: min(68vw, 220px);
+      }
+
+      .mockup-phone {
+        top: 98px;
+        width: min(38vw, 116px);
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <link href="https://www.ch7.com/style/main_2014.css" rel="stylesheet" type="text/css" />
+  <link rel="stylesheet" href="https://static.ch7.com/css/ch7hd-nav.css?v=15">
+
+  <!-- Mobile nav -->
+  <div class="mobile-header-area visible-xs">
+    <div class="container">
+      <div class="row">
+        <a href="https://www.ch7.com" target="_blank"><img
+            src="https://static.ch7.com/images/theme2018/Ch7HD-Logo-wesocial.png" class="hd-logo _mobile"></a>
+        <div class="navbar-header">
+          <button id="menu-main" data-target=".mobile-collapse" data-toggle="collapse" class="navbar-toggle"
+            type="button"><img src="https://static.ch7.com/images/theme2015/news/menu-down.png?2" /></button>
+        </div>
+        <ul class="nav collapse mobile-collapse">
+          <li><a href="https://www.ch7.com/drama">ละคร<p>DRAMA</p></a></li>
+          <li><a href="https://www.ch7.com/stars">ดารา<p>STAR</p></a></li>
+          <li><a href="https://news.ch7.com">ข่าว<p>NEWS</p></a></li>
+          <li><a href="https://www.ch7.com/sports">กีฬา<p>SPORT</p></a></li>
+          <li><a href="https://www.ch7.com/shows">รายการ<p>SHOW</p></a></li>
+          <li><a href="https://www.ch7.com/activities">กิจกรรม<p>ACTIVITY</p></a></li>
+          <li><a href="https://www.ch7.com/schedule.html">ผังรายการ<p>SCHEDULE</p></a></li>
+          <li><a href="https://www.ch7.com/7seesport">กีฬาเด็ด 7 สี<p>7SEESPORT</p></a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- Desktop nav -->
+  <div class="main-header-area hidden-xs">
+    <div class="container">
+      <div class="row">
+        <div class="search-area"></div>
+      </div>
+    </div>
+  </div>
+  <div class="main-nav-area hidden-xs">
+    <div class="container">
+      <div class="row">
+        <div class="navbar-header">
+          <a href="https://www.ch7.com" target="_blank"><img style="transform:scale(0.8);object-fit:contain;"
+              src="https://static.ch7.com/images/theme2018/Ch7HD-Logo-wesocial.png" class="hd-logo"></a>
+        </div>
+        <ul class="nav collapse navbar-collapse">
+          <li><a href="https://www.ch7.com/drama">ละคร<p>DRAMA</p></a></li>
+          <li><a href="https://www.ch7.com/stars">ดารา<p>STAR</p></a></li>
+          <li><a href="https://news.ch7.com">ข่าว<p>NEWS</p></a></li>
+          <li><a href="https://www.ch7.com/sports">กีฬา<p>SPORT</p></a></li>
+          <li><a href="https://www.ch7.com/shows">รายการ<p>SHOW</p></a></li>
+          <li><a href="https://www.ch7.com/activities">กิจกรรม<p>ACTIVITY</p></a></li>
+          <li><a href="https://www.ch7.com/schedule.html">ผังรายการ<p>SCHEDULE</p></a></li>
+          <li><a href="https://www.ch7.com/7seesport">กีฬาเด็ด 7 สี<p>7SEESPORT</p></a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <script type="text/javascript">
+    setTimeout(function () {
+      $('#menu-main').click(function () { $('.container').find('.collapse.in').collapse('hide'); });
+    }, 3000);
+  </script>
+
+  <!-- WeSocial sub-header -->
+  <div class="header-area">
+    <div class="container">
+      <div class="row">
+        <div class="header-link">
+          <div class="logo-area"><a href="index.html"><img
+                src="https://static.bugaboo.tv/images/theme2014/landing/ch7social-logo.png?b=2" /></a></div>
+          <button data-target=".menu-collapse" data-toggle="collapse" class="navbar-toggle" type="button"><img
+              src="https://static.bugaboo.tv/images/theme2014/landing/arrow-down.png" /></button>
+          <div class="collapse navbar-collapse menu-collapse">
+            <ul class="nav navbar-nav hidden-xs">
+              <li><a href="index.html">SOCIAL MEDIA</a></li>
+              <li class="active"><a href="https://www.ch7.com/wesocial/app.html">APPLICATION</a></li>
+              <li>
+                <div class="share-area">
+                  <a href="https://www.facebook.com/Ch7HD" target="_blank" class="share-icon fb"> </a>
+                  <a href="https://x.com/Ch7HD" target="_blank" class="share-icon tw"> </a>
+                </div>
+              </li>
+            </ul>
+            <ul class="visible-xs navbar-nav mobile">
+              <li class="dropdown"><a href="#" class="dropdown-toggle" data-toggle="dropdown">SOCIAL MEDIA <span
+                    class="caret"></span></a>
+                <ul class="dropdown-menu">
+                  <li><a href="social-fb.html">FACEBOOK</a></li>
+                  <li><a href="social-tw.html">TWITTER</a></li>
+                  <li><a href="social-yt.html">YOUTUBE</a></li>
+                  <li><a href="social-ig.html">INSTAGRAM</a></li>
+                  <li><a href="social-tt.html">TIKTOK</a></li>
+                  <li><a href="social-th.html">THREADS</a></li>
+                </ul>
+              </li>
+              <li class="active"><a href="https://www.ch7.com/wesocial/app.html">APPLICATION</a></li>
+              <li>
+                <div class="share-area">
+                  <a href="https://www.facebook.com/Ch7HD" target="_blank" class="share-icon fb"> </a>
+                  <a href="https://x.com/Ch7HD" target="_blank" class="share-icon tw"> </a>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- SECTION 1: CH7HD -->
+  <div id="bbtvch7" class="app-section" style="background:#fff;">
+    <div class="app-bg">
+      <img class="ch7-ellipse" src="img/bg_ch7hd_e2.svg" style="left:-291px;top:-53px;width:468px;height:458px;" />
+      <img class="ch7-ellipse" src="img/bg_ch7hd_e3.svg" style="left:27px;top:15px;width:277px;height:267px;" />
+      <img class="ch7-ellipse" src="img/bg_ch7hd_e7.svg" style="left:603px;top:-21px;width:349px;height:349px;" />
+      <img class="ch7-ellipse" src="img/bg_ch7hd_e8.svg" style="left:802px;top:-228px;width:745px;height:745px;" />
+      <img class="ch7-ellipse" src="img/bg_ch7hd_e6.svg" style="left:799px;top:544px;width:579px;height:579px;" />
+      <img class="ch7-ellipse" src="img/bg_ch7hd_e5.svg" style="left:1171px;top:602px;width:579px;height:579px;" />
+      <img class="ch7-ellipse" src="img/bg_ch7hd_e4.svg" style="left:-237px;top:616px;width:709px;height:709px;" />
+      <img class="ch7-ellipse" src="img/bg_ch7hd_e9.svg" style="left:244px;top:694px;width:341px;height:341px;" />
+    </div>
+    <div class="app-inner">
+      <div class="app-logo-box"><img src="img/ch7-app-icon.png" alt="CH7HD" /></div>
+      <div class="app-text">
+        <div class="lbl">Application</div>
+        <div class="nm">CH7HD</div>
+        <div class="dc">ตอบสนองทุกไลฟ์สไตล์ของผู้ชม ด้วยการพัฒนาช่องทางการรับชมแบบสดๆ เสิร์ฟตรงถึงมือคุณทุกที่ ทุกเวลา
+        </div>
+      </div>
+      <div class="app-stores">
+        <a href="https://apps.apple.com/th/app/ch7hd/id425888648"><img src="img/badge_appstore.svg" alt="App Store" /></a>
+        <a href="https://play.google.com/store/apps/details?id=com.Ch7.Android"><img src="img/badge_googleplay.svg" alt="Google Play" /></a>
+      </div>
+      <div class="app-devices">
+        <img src="img/app_ch7hd_ipad.png" class="mockup-ipad" alt="CH7HD iPad" />
+        <img src="img/app_ch7hd_phone.png" class="mockup-phone" alt="CH7HD Phone" />
+      </div>
+    </div>
+  </div>
+
+  <!-- SECTION 2: Bugaboo.TV -->
+  <div id="bugabootv" class="app-section">
+    <div class="app-bg">
+      <div class="app-bg-cover" style="background-image:url('img/app_bugaboo_bg.svg');"></div>
+    </div>
+    <div class="app-inner">
+      <div class="app-logo-box"><img src="img/bugaboo-app-icon.png" alt="Bugaboo.TV" />
+      </div>
+      <div class="app-text wh">
+        <div class="lbl">Application</div>
+        <div class="nm">Bugaboo.TV</div>
+        <div class="dc">สร้างสรรค์ความสนุก ปลุกเสียงหัวเราะไปกับการรับชมคลิปดัง รายการเนื้อหาโดนๆ
+          บนโลกอินเตอร์เน็ต<br />ผ่าน Application "Bugaboo.TV"</div>
+      </div>
+      <div class="app-stores" style="top:384px;">
+        <a href="https://apps.apple.com/th/app/bugaboo-tv/id1319756939"><img src="img/badge_appstore.svg" alt="App Store" /></a>
+        <a href="https://play.google.com/store/apps/details?id=com.bbtv.bugabootvinter"><img src="img/badge_googleplay.svg" alt="Google Play" /></a>
+      </div>
+      <div class="app-devices">
+        <img src="img/app_bugaboo_ipad.png" class="mockup-ipad" alt="Bugaboo iPad" />
+        <img src="img/app_bugaboo_phone.png" class="mockup-phone" alt="Bugaboo Phone" />
+      </div>
+    </div>
+  </div>
+
+  <!-- SECTION 3: THAI SUPERMODEL -->
+  <div id="tsm" class="app-section">
+    <div class="app-bg">
+      <div class="app-bg-cover" style="background-image:url('img/app_tsm_bg.png');"></div>
+    </div>
+    <div class="app-inner">
+      <div class="app-logo-box"><img src="img/tsm-app-icon.png" alt="Thai Supermodel" /></div>
+      <div class="app-text wh">
+        <div class="lbl">Application</div>
+        <div class="nm">THAI SUPERMODEL</div>
+        <div class="dc">โลดแล่นไปในโลกแห่งวงการแฟชั่นผ่าน Mobile Application ชั้นนำ "THAI SUPERMODEL"</div>
+      </div>
+      <div class="app-stores" style="top:384px;">
+        <a href="https://apps.apple.com/th/app/thai-supermodel/id469349509"><img src="img/badge_appstore.svg" alt="App Store" /></a>
+      </div>
+      <div class="app-devices">
+        <img src="img/app_tsm_ipad.png" class="mockup-ipad" alt="TSM iPad" />
+        <img src="img/app_tsm_phone.png" class="mockup-phone" alt="TSM Phone" />
+      </div>
+    </div>
+  </div>
+
+  <div class="footer">
+    <div class="container">
+      <div class="row"></div>
+    </div>
+    <div class="div_truehit"><!--BEGIN WEB STAT CODE -->
+      <script type="text/javascript"> __th_page = "sociallandingpage";</script>
+      <script type="text/javascript" src="//lvs.truehits.in.th/datasecure/p0027095.js"></script>
+      <noscript>
+        <a target="_blank" href="//truehits.net/stat.php?id=p0027095"><img
+            src="//hits.truehits.in.th/noscript.php?id=p0027095" alt="Thailand Web Stat" border="0" width="14"
+            height="17" align="absbottom" /></a>
+        <a target="_blank" href="//truehits.net/">Truehits.net</a>
+      </noscript>
+    </div><!-- END WEBSTAT CODE -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-DZ45Q72J1X"></script>
+    <script>window.dataLayer = window.dataLayer || []; function gtag() { dataLayer.push(arguments); } gtag('js', new Date()); gtag('config', 'G-DZ45Q72J1X');</script>
+    <script>(function (i, s, o, g, r, a, m) { i['GoogleAnalyticsObject'] = r; i[r] = i[r] || function () { (i[r].q = i[r].q || []).push(arguments) }, i[r].l = 1 * new Date(); a = s.createElement(o), m = s.getElementsByTagName(o)[0]; a.async = 1; a.src = g; m.parentNode.insertBefore(a, m) })(window, document, 'script', '//www.google-analytics.com/analytics.js', 'ga'); ga('create', 'UA-1565140-2', 'auto'); ga('send', 'pageview');</script>
+    <script
+      type='text/javascript'>var ad = new Array(); ad.push(['div-gpt-ad-1432884533127-0', '/15825898/Ch7.com_300x250_ROS', 300, 250]); ad.push(['div-gpt-ad-1432884533127-1', '/15825898/Ch7.com_728x90_ROS', 728, 90]); ad.push(['div-gpt-ad-1432884533127-2', '/15825898/Ch7.com_300x250_Live', 300, 250]);</script>
+    <script async='async' src='https://www.googletagservices.com/tag/js/gpt.js'></script>
+    <script
+      type="text/javascript">if (window.jQuery) { var googletag = googletag || {}; googletag.cmd = googletag.cmd || []; googletag.cmd.push(function () { googletag.pubads().enableSingleRequest(); googletag.pubads().enableAsyncRendering(); googletag.pubads().collapseEmptyDivs(); googletag.enableServices(); }); }</script>
+    <script>var _comscore = _comscore || []; _comscore.push({ c1: "2", c2: "19592956" }); (function () { var s = document.createElement("script"), el = document.getElementsByTagName("script")[0]; s.async = true; s.src = (document.location.protocol == "https:" ? "https://sb" : "http://b") + ".scorecardresearch.com/beacon.js"; el.parentNode.insertBefore(s, el); })();</script>
+    <noscript><img src="http://b.scorecardresearch.com/p?c1=2&c2=19592956&cv=2.0&cj=1" /></noscript>
+    <script>(function () { function loadTurbineTag() { window._sf_endpt = (new Date()).getTime(); var e = document.createElement('img'); e.setAttribute('style', 'display:none;'); e.setAttribute('src', "//th-gmtdmp.mookie1.com/t/v2/learn?tagid=V2_3264&&id=CH7&src.rand=" + window._sf_endpt + ""); document.body.appendChild(e); var el = document.createElement('img'); el.setAttribute('style', 'display:none;'); el.setAttribute('src', "//th-gmtdmp.mookie1.com/t/v2/activity?tagid=V2_122059&src.rand=" + window._sf_endpt + ""); document.body.appendChild(el); } var oldonload = window.onload; window.onload = (typeof window.onload != 'function') ? loadTurbineTag : function () { oldonload(); loadTurbineTag(); }; })();</script>
+  </div>
+
+  <script src="https://static.bugaboo.tv/js/jquery-1.11.0.min.js"></script>
+  <script src="https://static.bugaboo.tv/js/bootstrap.min.js"></script>
+</body>
+
+</html>
